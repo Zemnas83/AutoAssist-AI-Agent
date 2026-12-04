@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Riverbend Motors · AutoAssist</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 40 40" aria-hidden="true">
+      <rect width="40" height="40" rx="10" fill="#0b2540"/>
+      <path d="M8 26c4-6 8-9 12-9s8 3 12 9" stroke="#f2b134" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M8 31c4-3 8-4.5 12-4.5S28 28 32 31" stroke="#7fb3e6" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <div class="brand-name">Riverbend Motors</div>
+      <div class="brand-sub">AutoAssist · agentic AI demo</div>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="chat" role="tab">Customer Chat</button>
+    <button class="tab-btn" data-tab="dash" role="tab">Dealer Dashboard</button>
+  </nav>
+  <div class="status-area">
+    <span id="status-pill" class="pill"><span class="dot"></span><span id="status-text">Checking LLM…</span></span>
+    <select id="mode-select" title="LLM mode">
+      <option value="auto">Auto</option>
+      <option value="llm">LM Studio</option>
+      <option value="mock">Mock</option>
+    </select>
+  </div>
+</header>
+
+<main>
+  <!-- ======================= CUSTOMER CHAT ======================= -->
+  <section id="tab-chat" class="tab active">
+    <div class="chat-layout">
+      <div class="site">
+        <div class="hero">
+          <div class="eyebrow">New · Used · Certified Pre-Owned</div>
+          <h1>Find the right car,<br>any hour of the day.</h1>
+          <p>Chat with our AI assistant to see what's in stock, get a fair price, and book a test drive, even at 11 pm.</p>
+          <div class="hero-stats">
+            <div><strong>300</strong><span>vehicles in stock</span></div>
+            <div><strong>26</strong><span>popular models</span></div>
+            <div><strong>7 days</strong><span>test drives</span></div>
+          </div>
+        </div>
+
+        <div class="panel flow-panel">
+          <div class="panel-title">How AutoAssist answers</div>
+          <div class="flow">
+            <div class="flow-node concierge" id="node-concierge">
+              <div class="node-name">Concierge</div><div class="node-sub">routes each message</div>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-agents" id="flow-agents"><!-- filled by JS --></div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node guard" id="node-guard">
+              <div class="node-name">Guardrail</div><div class="node-sub">checks every reply</div>
+            </div>
+          </div>
+          <div class="route-info" id="route-info">Send a message to see the routing decision.</div>
+        </div>
+
+        <div class="panel demo-panel">
+          <div class="panel-title">Demo scenarios <span class="muted">one click plays a full conversation</span></div>
+          <div class="scenarios" id="scenarios"></div>
+          <div class="demo-actions">
+            <button class="btn ghost" id="btn-new">New chat</button>
+            <button class="btn ghost" id="btn-stop" disabled>Stop scenario</button>
+            <button class="btn danger" id="btn-reset">Reset demo</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="chat-widget" aria-label="Chat with AutoAssist">
+        <div class="chat-head">
+          <div class="avatar">AA</div>
+          <div>
+            <div class="chat-title">AutoAssist</div>
+            <div class="chat-sub">AI assistant · ask for a person any time</div>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+        <form class="composer" id="composer" autocomplete="off">
+          <input id="input" type="text" placeholder="Type a message…" maxlength="2000">
+          <button class="btn primary" id="send" type="submit">Send</button>
+        </form>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ======================= DEALER DASHBOARD ======================= -->
+  <section id="tab-dash" class="tab">
+    <div class="kpis" id="kpis"></div>
+
+    <div class="dash-grid">
+      <div class="panel">
+        <div class="panel-title">Leads <span class="muted">scored by the Lead Agent</span></div>
+        <table class="table" id="leads-table"></table>
+      </div>
+      <div class="panel">
+        <div class="panel-title">Upcoming test drives</div>
+        <table class="table" id="appt-table"></table>
+      </div>
+
+      <div class="panel memory-panel">
+        <div class="panel-title">Memory pack <span class="muted">what the AI remembers about this customer</span>
+          <span class="badge" id="mem-badge"></span></div>
+        <div id="memory"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-title">Agent activity log <span class="muted">this conversation, newest first</span></div>
+        <div class="activity" id="activity"></div>
+      </div>
+
+      <div class="panel wide">
+        <div class="panel-title">Predictive insights <span class="muted" id="insight-sub"></span></div>
+        <div class="insights" id="insights"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1001 @@
+lead_id,source,timeline,budget_known,has_trade_in,payment_method,response_time_min,test_drive_taken,converted
+L10000,Website chat,1-3 months,1,0,Unknown,217,0,0
+L10001,Walk-in,Just browsing,1,0,Finance,160,0,0
+L10002,Website chat,Just browsing,1,0,Unknown,31,0,0
+L10003,Referral,1-3 months,1,0,Finance,44,0,0
+L10004,Third-party listing,Just browsing,1,0,Finance,606,0,0
+L10005,Phone,This month,0,1,Lease,138,0,0
+L10006,Website chat,This month,0,0,Unknown,53,1,1
+L10007,Website chat,Just browsing,1,0,Finance,6,0,0
+L10008,Phone,1-3 months,0,0,Finance,140,1,0
+L10009,Third-party listing,1-3 months,1,0,Finance,11,1,0
+L10010,Referral,1-3 months,1,0,Finance,113,1,1
+L10011,Walk-in,1-3 months,1,1,Finance,64,1,1
+L10012,Third-party listing,This month,1,0,Finance,93,0,1
+L10013,Walk-in,1-3 months,1,0,Unknown,43,0,0
+L10014,Website chat,This month,1,0,Unknown,3,0,0
+L10015,Phone,1-3 months,0,0,Lease,254,0,0
+L10016,Third-party listing,This month,0,1,Finance,247,1,1
+L10017,Phone,1-3 months,0,0,Finance,190,0,0
+L10018,Phone,1-3 months,1,1,Cash,218,1,0
+L10019,Walk-in,This month,1,0,Lease,53,0,1
+L10020,Website chat,This month,1,0,Lease,84,0,1
+L10021,Phone,Just browsing,0,0,Finance,216,0,0
+L10022,Phone,This month,1,1,Finance,50,0,0
+L10023,Third-party listing,Just browsing,0,1,Finance,28,0,0
+L10024,Website chat,This week,1,0,Lease,414,1,0
+L10025,Referral,Just browsing,1,0,Cash,113,1,0
+L10026,Walk-in,1-3 months,0,0,Finance,121,0,0
+L10027,Referral,1-3 months,0,0,Unknown,109,0,0
+L10028,Phone,Just browsing,0,1,Unknown,82,0,0
+L10029,Referral,This month,1,0,Finance,134,1,1
+L10030,Website chat,1-3 months,0,0,Unknown,51,1,0
+L10031,Third-party listing,Just browsing,1,0,Unknown,119,0,0
+L10032,Phone,This month,1,1,Finance,61,1,1
+L10033,Walk-in,Just browsing,0,0,Lease,14,1,0
+L10034,Third-party listing,This week,0,0,Cash,145,1,0
+L10035,Website chat,This month,1,0,Finance,53,1,1
+L10036,Website chat,1-3 months,0,1,Unknown,62,1,1
+L10037,Walk-in,1-3 months,1,1,Finance,142,0,0
+L10038,Phone,This month,1,0,Lease,7,0,0
+L10039,Website chat,This month,0,0,Finance,166,0,0
+L10040,Website chat,Just browsing,0,1,Cash,186,1,1
+L10041,Referral,This month,0,0,Finance,20,0,0
+L10042,Third-party listing,This week,1,0,Finance,18,0,1
+L10043,Referral,1-3 months,1,1,Cash,278,0,0
+L10044,Walk-in,1-3 months,1,0,Cash,71,1,1
+L10045,Walk-in,This month,1,1,Finance,18,0,0
+L10046,Walk-in,1-3 months,0,0,Cash,147,0,0
+L10047,Third-party listing,This week,1,1,Unknown,48,0,1
+L10048,Walk-in,This month,0,0,Finance,6,0,1
+L10049,Website chat,This month,1,0,Finance,21,0,0
+L10050,Phone,1-3 months,1,0,Unknown,2,0,0
+L10051,Walk-in,Just browsing,0,0,Lease,66,0,0
+L10052,Third-party listing,Just browsing,1,0,Finance,16,0,0
+L10053,Phone,1-3 months,0,1,Finance,254,1,1
+L10054,Referral,This week,1,1,Lease,105,1,1
+L10055,Referral,1-3 months,1,0,Finance,8,1,1
+L10056,Referral,This week,0,0,Unknown,10,0,1
+L10057,Phone,Just browsing,0,0,Lease,33,0,0
+L10058,Phone,1-3 months,1,1,Unknown,75,0,0
+L10059,Phone,1-3 months,1,0,Lease,273,0,0
+L10060,Referral,This month,0,1,Finance,42,0,0
+L10061,Walk-in,This week,0,1,Cash,21,0,1
+L10062,Website chat,This week,0,0,Lease,76,1,1
+L10063,Walk-in,This month,0,0,Finance,106,0,0
+L10064,Walk-in,1-3 months,0,0,Cash,34,0,0
+L10065,Referral,1-3 months,0,0,Finance,10,0,1
+L10066,Website chat,This month,0,1,Finance,322,1,1
+L10067,Third-party listing,1-3 months,1,1,Unknown,49,1,1
+L10068,Walk-in,1-3 months,0,1,Finance,199,0,1
+L10069,Walk-in,1-3 months,1,0,Lease,66,1,1
+L10070,Walk-in,Just browsing,0,0,Finance,67,0,1
+L10071,Referral,This month,1,0,Finance,109,1,1
+L10072,Referral,This month,1,0,Finance,39,0,1
+L10073,Website chat,Just browsing,1,0,Unknown,80,1,0
+L10074,Referral,Just browsing,1,0,Finance,81,1,1
+L10075,Third-party listing,This month,1,0,Cash,131,1,0
+L10076,Phone,1-3 months,0,0,Lease,216,1,1
+L10077,Third-party listing,Just browsing,1,0,Finance,17,0,0
+L10078,Website chat,This week,0,0,Cash,33,0,1
+L10079,Referral,This month,1,0,Finance,67,0,0
+L10080,Third-party listing,Just browsing,0,0,Lease,165,0,0
+L10081,Walk-in,1-3 months,1,0,Finance,3,0,1
+L10082,Walk-in,1-3 months,1,0,Unknown,253,0,0
+L10083,Website chat,This month,1,1,Cash,36,0,0
+L10084,Phone,Just browsing,0,1,Finance,59,1,0
+L10085,Walk-in,This month,1,0,Finance,114,0,0
+L10086,Referral,1-3 months,1,0,Unknown,149,1,1
+L10087,Third-party listing,1-3 months,1,0,Finance,162,1,0
+L10088,Website chat,This month,0,1,Unknown,96,0,0
+L10089,Walk-in,Just browsing,1,0,Lease,42,1,0
+L10090,Referral,Just browsing,0,1,Unknown,63,0,0
+L10091,Referral,This week,0,0,Finance,91,0,0
+L10092,Walk-in,This month,1,1,Cash,108,0,1
+L10093,Website chat,Just browsing,1,1,Finance,89,1,1
+L10094,Website chat,This month,1,1,Lease,26,0,0
+L10095,Third-party listing,1-3 months,0,1,Finance,31,1,0
+L10096,Referral,This month,1,0,Finance,32,0,1
+L10097,Referral,This month,1,0,Cash,160,0,1
+L10098,Phone,This month,1,1,Lease,39,0,0
+L10099,Third-party listing,This month,0,0,Lease,29,0,1
+L10100,Third-party listing,1-3 months,1,1,Lease,19,1,1
+L10101,Walk-in,1-3 months,0,0,Finance,10,0,0
+L10102,Third-party listing,This month,1,0,Finance,220,1,1
+L10103,Third-party listing,Just browsing,1,0,Cash,107,0,0
+L10104,Third-party listing,This month,1,1,Lease,33,0,0
+L10105,Phone,This week,1,1,Cash,81,1,1
+L10106,Walk-in,Just browsing,0,0,Finance,324,0,0
+L10107,Walk-in,Just browsing,1,1,Unknown,14,1,1
+L10108,Referral,This week,1,0,Finance,8,1,1
+L10109,Website chat,1-3 months,1,0,Unknown,1,1,1
+L10110,Phone,1-3 months,0,0,Lease,161,0,0
+L10111,Website chat,This month,1,0,Finance,36,1,1
+L10112,Referral,1-3 months,1,1,Lease,317,1,0
+L10113,Third-party listing,Just browsing,1,1,Unknown,85,0,0
+L10114,Third-party listing,This week,1,1,Finance,38,0,1
+L10115,Walk-in,This month,0,0,Finance,280,1,1
+L10116,Phone,Just browsing,1,1,Lease,10,0,0
+L10117,Website chat,This month,1,0,Lease,2,0,0
+L10118,Referral,Just browsing,1,1,Lease,84,0,0
+L10119,Walk-in,Just browsing,0,0,Unknown,11,1,0
+L10120,Referral,Just browsing,1,1,Unknown,111,1,0
+L10121,Phone,1-3 months,1,1,Finance,12,0,1
+L10122,Phone,1-3 months,1,1,Finance,154,0,1
+L10123,Walk-in,This month,1,1,Finance,11,0,1
+L10124,Referral,This month,1,1,Lease,91,0,1
+L10125,Referral,1-3 months,1,0,Unknown,119,0,0
+L10126,Website chat,This month,1,0,Lease,151,1,1
+L10127,Website chat,This month,0,1,Finance,19,0,0
+L10128,Website chat,Just browsing,1,1,Finance,28,1,0
+L10129,Third-party listing,1-3 months,1,0,Finance,247,1,0
+L10130,Third-party listing,This month,0,0,Unknown,103,1,1
+L10131,Website chat,Just browsing,0,1,Cash,141,0,0
+L10132,Third-party listing,This week,1,1,Finance,113,0,1
+L10133,Phone,This month,1,0,Finance,38,1,1
+L10134,Referral,Just browsing,1,0,Finance,45,0,0
+L10135,Phone,Just browsing,0,0,Finance,21,0,0
+L10136,Walk-in,Just browsing,1,0,Finance,80,0,0
+L10137,Referral,Just browsing,1,0,Cash,61,1,0
+L10138,Third-party listing,This month,0,1,Finance,22,1,1
+L10139,Third-party listing,Just browsing,0,0,Cash,40,1,0
+L10140,Walk-in,This month,1,1,Unknown,291,0,1
+L10141,Phone,1-3 months,1,0,Unknown,31,0,0
+L10142,Third-party listing,This month,1,0,Unknown,97,0,1
+L10143,Phone,1-3 months,0,0,Lease,87,1,0
+L10144,Website chat,1-3 months,0,0,Finance,26,0,0
+L10145,Website chat,Just browsing,1,0,Unknown,45,0,0
+L10146,Third-party listing,1-3 months,0,1,Cash,113,1,1
+L10147,Website chat,Just browsing,1,0,Finance,84,0,0
+L10148,Referral,1-3 months,1,0,Finance,228,1,1
+L10149,Website chat,This week,1,0,Unknown,488,0,1
+L10150,Referral,Just browsing,0,0,Lease,85,0,0
+L10151,Referral,1-3 months,0,1,Finance,156,0,0
+L10152,Phone,1-3 months,1,0,Finance,169,0,0
+L10153,Website chat,1-3 months,1,0,Finance,26,0,1
+L10154,Walk-in,1-3 months,1,0,Cash,26,1,1
+L10155,Referral,This month,1,1,Finance,4,1,1
+L10156,Website chat,This month,1,1,Finance,261,1,1
+L10157,Referral,1-3 months,0,1,Unknown,13,0,0
+L10158,Walk-in,1-3 months,1,1,Finance,79,1,1
+L10159,Phone,This month,0,1,Finance,16,0,1
+L10160,Walk-in,This month,0,0,Unknown,60,0,0
+L10161,Website chat,This month,1,1,Finance,136,0,0
+L10162,Walk-in,1-3 months,1,0,Finance,124,0,0
+L10163,Third-party listing,1-3 months,1,1,Lease,274,0,0
+L10164,Phone,Just browsing,1,1,Unknown,54,0,0
+L10165,Third-party listing,1-3 months,0,1,Lease,55,1,0
+L10166,Phone,This month,0,0,Unknown,213,1,1
+L10167,Third-party listing,This month,1,0,Cash,70,0,1
+L10168,Website chat,This month,1,1,Finance,71,1,1
+L10169,Phone,This week,1,0,Lease,53,0,0
+L10170,Phone,Just browsing,0,1,Finance,29,0,0
+L10171,Referral,1-3 months,0,1,Unknown,26,1,0
+L10172,Walk-in,1-3 months,1,0,Finance,1,0,0
+L10173,Referral,This month,1,0,Finance,234,0,0
+L10174,Phone,Just browsing,1,1,Finance,34,1,0
+L10175,Referral,This week,1,0,Cash,16,1,1
+L10176,Third-party listing,Just browsing,0,1,Unknown,358,0,0
+L10177,Walk-in,This month,1,0,Unknown,42,1,0
+L10178,Walk-in,This month,1,1,Finance,130,0,0
+L10179,Walk-in,1-3 months,1,0,Finance,154,1,0
+L10180,Walk-in,This month,1,1,Unknown,36,0,1
+L10181,Third-party listing,1-3 months,1,1,Finance,16,0,0
+L10182,Phone,1-3 months,0,1,Lease,105,0,0
+L10183,Walk-in,Just browsing,1,1,Finance,38,0,0
+L10184,Walk-in,This week,1,0,Finance,135,0,1
+L10185,Third-party listing,1-3 months,1,0,Finance,36,0,0
+L10186,Phone,1-3 months,1,1,Unknown,7,0,0
+L10187,Walk-in,Just browsing,1,0,Lease,22,1,1
+L10188,Walk-in,This month,0,0,Finance,124,1,1
+L10189,Referral,This month,0,0,Unknown,6,0,1
+L10190,Phone,This month,1,0,Unknown,141,0,0
+L10191,Website chat,1-3 months,1,0,Unknown,69,0,0
+L10192,Website chat,1-3 months,1,0,Finance,7,0,0
+L10193,Referral,1-3 months,0,0,Lease,7,0,1
+L10194,Phone,Just browsing,0,0,Unknown,47,1,0
+L10195,Referral,This week,1,0,Finance,23,0,1
+L10196,Referral,1-3 months,1,0,Unknown,202,0,0
+L10197,Third-party listing,Just browsing,1,1,Finance,83,0,0
+L10198,Phone,This month,1,0,Unknown,97,1,1
+L10199,Walk-in,This month,0,0,Finance,190,0,1
+L10200,Referral,This week,0,0,Finance,5,0,1
+L10201,Referral,1-3 months,1,0,Cash,78,0,1
+L10202,Third-party listing,This week,1,0,Lease,35,1,0
+L10203,Phone,This month,1,1,Cash,1,0,1
+L10204,Website chat,This month,0,0,Finance,170,1,0
+L10205,Website chat,1-3 months,0,0,Finance,300,0,0
+L10206,Website chat,This week,1,0,Finance,16,0,0
+L10207,Website chat,1-3 months,1,0,Finance,87,0,0
+L10208,Third-party listing,Just browsing,0,0,Unknown,19,0,0
+L10209,Third-party listing,This week,1,0,Finance,166,0,1
+L10210,Website chat,This month,0,1,Unknown,221,1,1
+L10211,Phone,1-3 months,1,1,Finance,23,0,1
+L10212,Referral,1-3 months,1,0,Finance,175,0,1
+L10213,Referral,1-3 months,0,1,Lease,41,0,0
+L10214,Referral,1-3 months,0,0,Finance,66,0,1
+L10215,Website chat,1-3 months,0,1,Lease,26,1,0
+L10216,Walk-in,This month,0,0,Cash,78,0,0
+L10217,Third-party listing,This month,1,1,Lease,172,0,0
+L10218,Website chat,Just browsing,0,1,Lease,163,1,0
+L10219,Website chat,1-3 months,1,1,Lease,153,0,0
+L10220,Third-party listing,1-3 months,1,0,Lease,96,0,0
+L10221,Third-party listing,This month,0,0,Cash,98,0,0
+L10222,Phone,This month,0,0,Finance,71,1,0
+L10223,Website chat,This week,0,1,Finance,55,0,0
+L10224,Phone,This month,0,0,Cash,14,0,0
+L10225,Third-party listing,1-3 months,1,0,Finance,177,0,0
+L10226,Walk-in,1-3 months,0,0,Finance,16,0,0
+L10227,Phone,This month,0,0,Cash,280,0,1
+L10228,Website chat,Just browsing,0,1,Unknown,322,0,0
+L10229,Third-party listing,1-3 months,1,1,Lease,100,1,0
+L10230,Phone,Just browsing,1,0,Finance,156,0,0
+L10231,Third-party listing,This month,1,0,Cash,26,0,1
+L10232,Walk-in,This week,1,0,Cash,101,1,1
+L10233,Walk-in,Just browsing,1,1,Finance,10,0,0
+L10234,Referral,This month,1,0,Cash,7,0,0
+L10235,Walk-in,Just browsing,0,1,Unknown,27,0,0
+L10236,Third-party listing,Just browsing,0,0,Unknown,23,1,0
+L10237,Phone,Just browsing,0,1,Unknown,62,0,0
+L10238,Website chat,1-3 months,0,1,Lease,30,1,1
+L10239,Referral,1-3 months,1,1,Finance,113,0,0
+L10240,Third-party listing,1-3 months,0,1,Unknown,111,0,0
+L10241,Referral,1-3 months,0,0,Finance,11,0,0
+L10242,Website chat,1-3 months,1,0,Finance,101,0,0
+L10243,Referral,1-3 months,1,0,Finance,56,0,1
+L10244,Referral,Just browsing,0,0,Lease,3,0,1
+L10245,Walk-in,This week,0,0,Lease,171,1,0
+L10246,Walk-in,This month,0,1,Unknown,36,0,0
+L10247,Third-party listing,This month,0,0,Finance,47,1,0
+L10248,Referral,Just browsing,1,0,Lease,163,1,0
+L10249,Website chat,Just browsing,1,0,Lease,92,0,0
+L10250,Referral,This month,0,0,Unknown,289,1,1
+L10251,Phone,This month,1,0,Finance,74,1,1
+L10252,Website chat,This month,1,0,Unknown,47,1,0
+L10253,Phone,This month,1,1,Unknown,120,0,0
+L10254,Phone,1-3 months,1,0,Finance,4,0,0
+L10255,Walk-in,This week,1,0,Finance,188,0,0
+L10256,Third-party listing,This week,1,1,Lease,164,0,0
+L10257,Phone,This month,1,0,Finance,78,0,1
+L10258,Walk-in,1-3 months,0,0,Finance,42,0,0
+L10259,Walk-in,1-3 months,1,0,Finance,159,0,0
+L10260,Phone,This week,0,0,Cash,59,1,0
+L10261,Phone,This month,1,0,Unknown,155,1,1
+L10262,Website chat,1-3 months,1,0,Finance,493,1,1
+L10263,Website chat,Just browsing,1,0,Finance,40,0,0
+L10264,Walk-in,Just browsing,0,0,Cash,110,0,0
+L10265,Third-party listing,1-3 months,1,0,Finance,24,0,0
+L10266,Referral,This week,1,0,Finance,1,0,1
+L10267,Walk-in,1-3 months,0,1,Finance,49,1,1
+L10268,Phone,Just browsing,0,0,Finance,238,0,0
+L10269,Website chat,Just browsing,1,0,Finance,48,0,0
+L10270,Walk-in,This month,1,1,Finance,27,1,1
+L10271,Third-party listing,This month,0,0,Finance,126,0,1
+L10272,Phone,This week,1,0,Finance,1,0,1
+L10273,Walk-in,This month,1,0,Cash,177,0,1
+L10274,Phone,1-3 months,1,0,Finance,104,1,1
+L10275,Third-party listing,Just browsing,0,0,Finance,15,0,1
+L10276,Website chat,Just browsing,0,0,Finance,245,0,0
+L10277,Third-party listing,1-3 months,1,1,Finance,16,0,0
+L10278,Referral,Just browsing,1,1,Finance,12,0,0
+L10279,Walk-in,This week,0,0,Unknown,4,1,0
+L10280,Referral,Just browsing,0,0,Unknown,10,0,0
+L10281,Walk-in,Just browsing,1,0,Cash,128,0,0
+L10282,Third-party listing,This month,1,0,Finance,52,1,1
+L10283,Website chat,This month,1,1,Cash,139,1,1
+L10284,Website chat,1-3 months,1,0,Finance,80,0,0
+L10285,Walk-in,1-3 months,1,1,Finance,19,0,1
+L10286,Referral,1-3 months,1,1,Finance,109,0,1
+L10287,Third-party listing,Just browsing,0,1,Finance,21,0,1
+L10288,Referral,This month,0,0,Finance,25,0,0
+L10289,Third-party listing,Just browsing,0,1,Unknown,5,1,0
+L10290,Walk-in,Just browsing,1,0,Unknown,89,1,0
+L10291,Walk-in,This month,1,0,Finance,167,1,0
+L10292,Walk-in,1-3 months,0,1,Lease,54,0,1
+L10293,Website chat,This week,0,0,Finance,36,0,1
+L10294,Referral,This month,1,0,Finance,129,0,0
+L10295,Third-party listing,Just browsing,1,0,Finance,488,0,0
+L10296,Third-party listing,This week,1,1,Lease,7,0,1
+L10297,Third-party listing,This month,0,0,Cash,331,0,0
+L10298,Website chat,1-3 months,0,1,Unknown,230,0,0
+L10299,Website chat,This month,1,1,Finance,19,1,1
+L10300,Referral,This week,1,0,Lease,31,1,1
+L10301,Walk-in,This week,0,0,Cash,87,1,0
+L10302,Walk-in,This week,0,0,Finance,1,1,1
+L10303,Phone,This week,1,0,Cash,7,0,0
+L10304,Phone,1-3 months,1,0,Finance,125,0,0
+L10305,Walk-in,Just browsing,0,0,Unknown,55,0,0
+L10306,Walk-in,1-3 months,1,0,Unknown,193,0,1
+L10307,Walk-in,This week,1,0,Cash,24,0,0
+L10308,Walk-in,This month,1,0,Cash,55,0,1
+L10309,Walk-in,This month,1,0,Finance,23,1,1
+L10310,Phone,This month,1,0,Unknown,43,1,1
+L10311,Referral,This week,0,1,Unknown,135,0,1
+L10312,Third-party listing,This month,0,0,Unknown,51,0,1
+L10313,Third-party listing,This month,0,1,Lease,75,1,1
+L10314,Third-party listing,This month,1,1,Lease,130,0,0
+L10315,Phone,1-3 months,0,1,Finance,7,1,0
+L10316,Website chat,This month,1,0,Finance,123,0,1
+L10317,Website chat,This month,0,0,Unknown,59,0,0
+L10318,Website chat,Just browsing,1,0,Finance,12,0,0
+L10319,Phone,1-3 months,1,0,Lease,211,0,0
+L10320,Third-party listing,Just browsing,1,1,Unknown,58,0,0
+L10321,Phone,1-3 months,0,0,Cash,19,0,0
+L10322,Phone,This month,1,1,Finance,18,0,0
+L10323,Third-party listing,This week,0,0,Finance,91,1,0
+L10324,Website chat,This month,0,0,Lease,81,0,0
+L10325,Walk-in,This month,1,0,Unknown,61,0,1
+L10326,Third-party listing,1-3 months,1,0,Finance,29,0,0
+L10327,Website chat,This month,1,0,Unknown,1,0,1
+L10328,Third-party listing,Just browsing,1,1,Lease,108,1,0
+L10329,Referral,This month,1,0,Lease,73,0,1
+L10330,Referral,Just browsing,1,0,Finance,64,1,0
+L10331,Website chat,This month,1,1,Cash,25,1,1
+L10332,Website chat,1-3 months,1,0,Finance,79,0,0
+L10333,Walk-in,Just browsing,1,1,Lease,21,0,1
+L10334,Website chat,1-3 months,1,0,Lease,22,0,0
+L10335,Phone,This month,0,0,Cash,111,0,0
+L10336,Phone,Just browsing,1,1,Finance,18,1,1
+L10337,Phone,1-3 months,1,1,Unknown,19,0,0
+L10338,Third-party listing,This month,0,0,Lease,64,1,1
+L10339,Walk-in,1-3 months,1,0,Unknown,27,0,1
+L10340,Website chat,1-3 months,0,1,Unknown,51,0,0
+L10341,Referral,This week,0,1,Cash,224,0,0
+L10342,Website chat,1-3 months,0,1,Finance,150,0,0
+L10343,Referral,This month,0,1,Cash,4,0,1
+L10344,Referral,This month,0,0,Finance,183,0,1
+L10345,Referral,This month,1,1,Finance,413,0,1
+L10346,Website chat,This month,0,0,Finance,263,1,1
+L10347,Referral,This week,1,1,Finance,33,0,1
+L10348,Third-party listing,This month,0,0,Finance,172,0,0
+L10349,Walk-in,Just browsing,1,1,Cash,31,1,0
+L10350,Third-party listing,This month,1,1,Finance,90,0,1
+L10351,Website chat,1-3 months,1,1,Finance,105,1,1
+L10352,Referral,This week,1,0,Finance,36,1,1
+L10353,Walk-in,1-3 months,0,0,Finance,38,0,0
+L10354,Third-party listing,Just browsing,0,0,Unknown,111,0,0
+L10355,Third-party listing,1-3 months,1,1,Cash,10,0,0
+L10356,Website chat,1-3 months,1,0,Unknown,118,1,1
+L10357,Third-party listing,Just browsing,1,1,Unknown,6,1,0
+L10358,Walk-in,This month,0,0,Unknown,283,0,0
+L10359,Phone,This month,0,1,Unknown,84,1,1
+L10360,Third-party listing,1-3 months,1,1,Finance,109,0,0
+L10361,Third-party listing,This week,1,0,Unknown,8,0,0
+L10362,Third-party listing,This month,1,1,Finance,34,0,1
+L10363,Third-party listing,1-3 months,1,1,Finance,282,1,0
+L10364,Phone,1-3 months,1,0,Finance,3,0,1
+L10365,Third-party listing,This month,0,1,Finance,76,0,0
+L10366,Website chat,1-3 months,0,0,Unknown,14,1,1
+L10367,Third-party listing,This week,1,1,Finance,38,1,1
+L10368,Website chat,1-3 months,0,1,Finance,156,0,0
+L10369,Website chat,Just browsing,0,1,Finance,104,1,0
+L10370,Third-party listing,1-3 months,1,0,Unknown,278,1,0
+L10371,Referral,Just browsing,0,1,Unknown,61,0,0
+L10372,Phone,This week,1,1,Finance,61,1,1
+L10373,Walk-in,1-3 months,0,1,Finance,1,0,0
+L10374,Walk-in,1-3 months,1,1,Finance,85,1,1
+L10375,Walk-in,This month,0,0,Finance,310,0,0
+L10376,Third-party listing,This month,1,0,Lease,187,1,1
+L10377,Walk-in,Just browsing,0,0,Unknown,41,1,0
+L10378,Phone,Just browsing,0,1,Finance,2,0,0
+L10379,Third-party listing,1-3 months,0,0,Cash,45,0,0
+L10380,Referral,1-3 months,1,0,Unknown,26,0,0
+L10381,Website chat,1-3 months,0,0,Unknown,33,0,0
+L10382,Third-party listing,This week,1,0,Unknown,122,0,0
+L10383,Website chat,This month,1,1,Finance,55,0,0
+L10384,Third-party listing,This week,0,0,Unknown,192,0,0
+L10385,Website chat,This week,1,0,Cash,74,1,1
+L10386,Referral,This week,0,1,Finance,43,1,1
+L10387,Referral,This month,0,0,Finance,6,0,1
+L10388,Walk-in,1-3 months,1,1,Lease,298,1,0
+L10389,Website chat,Just browsing,1,0,Unknown,74,0,0
+L10390,Website chat,This month,1,1,Unknown,71,0,0
+L10391,Phone,1-3 months,1,0,Finance,79,0,0
+L10392,Walk-in,This week,0,0,Lease,48,0,1
+L10393,Walk-in,Just browsing,1,1,Cash,127,0,0
+L10394,Website chat,This month,0,0,Finance,38,0,0
+L10395,Phone,This week,0,1,Lease,8,0,1
+L10396,Phone,1-3 months,1,0,Finance,72,0,0
+L10397,Walk-in,1-3 months,1,0,Finance,249,0,0
+L10398,Third-party listing,1-3 months,0,0,Unknown,24,0,0
+L10399,Third-party listing,1-3 months,0,0,Unknown,62,0,0
+L10400,Walk-in,This month,1,0,Cash,10,0,1
+L10401,Website chat,This month,1,0,Lease,7,0,1
+L10402,Walk-in,1-3 months,1,0,Finance,43,1,1
+L10403,Referral,1-3 months,1,0,Unknown,63,0,0
+L10404,Referral,Just browsing,1,0,Finance,105,0,0
+L10405,Referral,Just browsing,1,0,Unknown,9,1,1
+L10406,Third-party listing,1-3 months,0,0,Cash,125,1,0
+L10407,Website chat,This month,1,0,Cash,86,1,1
+L10408,Phone,Just browsing,0,0,Finance,63,0,0
+L10409,Referral,Just browsing,1,0,Finance,12,0,1
+L10410,Referral,This month,1,1,Finance,11,1,1
+L10411,Third-party listing,1-3 months,1,1,Lease,96,1,1
+L10412,Walk-in,This month,1,0,Unknown,24,0,0
+L10413,Website chat,This week,1,0,Unknown,75,0,1
+L10414,Referral,This week,1,0,Lease,11,0,1
+L10415,Phone,1-3 months,1,1,Unknown,99,0,0
+L10416,Third-party listing,Just browsing,0,1,Finance,77,0,0
+L10417,Phone,This month,1,1,Unknown,19,0,0
+L10418,Third-party listing,This month,1,0,Finance,42,0,1
+L10419,Phone,1-3 months,1,1,Unknown,14,0,0
+L10420,Third-party listing,This month,1,0,Finance,45,0,0
+L10421,Website chat,This week,1,0,Unknown,7,0,0
+L10422,Phone,This month,0,0,Lease,250,0,0
+L10423,Referral,This week,1,1,Finance,117,0,1
+L10424,Third-party listing,1-3 months,1,0,Unknown,198,0,0
+L10425,Third-party listing,This month,1,0,Finance,83,0,0
+L10426,Third-party listing,Just browsing,1,1,Finance,95,0,0
+L10427,Phone,1-3 months,0,0,Cash,61,0,0
+L10428,Phone,1-3 months,0,0,Lease,77,0,1
+L10429,Referral,Just browsing,1,0,Finance,90,0,0
+L10430,Phone,1-3 months,1,0,Unknown,76,1,1
+L10431,Walk-in,1-3 months,1,1,Finance,97,0,0
+L10432,Third-party listing,Just browsing,0,1,Lease,113,0,0
+L10433,Referral,1-3 months,1,0,Unknown,92,1,0
+L10434,Walk-in,This month,0,0,Finance,60,1,1
+L10435,Phone,This month,1,1,Finance,43,0,1
+L10436,Website chat,This month,0,0,Cash,423,0,0
+L10437,Phone,This month,1,0,Lease,61,1,1
+L10438,Walk-in,This week,1,1,Unknown,6,0,1
+L10439,Phone,1-3 months,1,1,Lease,50,1,0
+L10440,Website chat,This week,1,0,Finance,51,1,1
+L10441,Phone,Just browsing,0,1,Finance,3,0,0
+L10442,Third-party listing,Just browsing,0,1,Lease,279,1,0
+L10443,Walk-in,Just browsing,1,1,Finance,25,0,0
+L10444,Third-party listing,This month,1,0,Finance,178,0,0
+L10445,Third-party listing,This week,1,0,Finance,121,0,0
+L10446,Referral,This week,0,1,Lease,52,0,1
+L10447,Website chat,1-3 months,0,0,Lease,43,0,0
+L10448,Referral,This month,1,1,Finance,29,0,0
+L10449,Referral,1-3 months,1,1,Unknown,26,0,0
+L10450,Website chat,This month,1,1,Cash,116,0,1
+L10451,Walk-in,This month,1,0,Finance,16,1,1
+L10452,Phone,1-3 months,0,0,Unknown,41,0,1
+L10453,Third-party listing,This week,0,1,Finance,242,0,1
+L10454,Referral,This month,0,1,Finance,67,1,1
+L10455,Website chat,1-3 months,0,0,Unknown,122,1,0
+L10456,Referral,Just browsing,1,0,Finance,113,1,1
+L10457,Third-party listing,1-3 months,0,0,Finance,18,0,0
+L10458,Website chat,This month,1,1,Unknown,63,0,0
+L10459,Third-party listing,This week,1,1,Unknown,162,0,1
+L10460,Third-party listing,1-3 months,0,0,Finance,84,1,0
+L10461,Third-party listing,This week,1,0,Lease,46,0,1
+L10462,Phone,1-3 months,0,0,Unknown,78,0,0
+L10463,Walk-in,1-3 months,1,0,Cash,148,1,0
+L10464,Walk-in,Just browsing,1,0,Finance,33,1,0
+L10465,Website chat,This month,0,0,Finance,81,0,1
+L10466,Walk-in,This month,1,0,Unknown,27,0,0
+L10467,Walk-in,Just browsing,1,0,Finance,266,0,0
+L10468,Walk-in,This month,1,0,Unknown,186,1,1
+L10469,Phone,1-3 months,1,0,Unknown,7,1,1
+L10470,Phone,This month,0,1,Lease,29,1,1
+L10471,Phone,This month,1,1,Lease,39,1,1
+L10472,Phone,1-3 months,0,0,Finance,65,0,0
+L10473,Phone,1-3 months,0,1,Unknown,37,0,0
+L10474,Walk-in,This week,0,1,Lease,30,1,1
+L10475,Website chat,Just browsing,1,0,Finance,158,1,0
+L10476,Walk-in,Just browsing,1,0,Finance,4,0,0
+L10477,Third-party listing,1-3 months,0,0,Cash,8,0,0
+L10478,Phone,1-3 months,1,0,Unknown,78,0,0
+L10479,Walk-in,1-3 months,1,1,Lease,114,0,1
+L10480,Phone,Just browsing,1,0,Finance,29,0,0
+L10481,Referral,This week,1,0,Finance,157,0,0
+L10482,Third-party listing,Just browsing,1,0,Unknown,108,0,0
+L10483,Referral,This month,1,1,Finance,60,0,1
+L10484,Walk-in,Just browsing,1,0,Finance,49,0,0
+L10485,Walk-in,This week,1,0,Cash,286,0,1
+L10486,Third-party listing,This month,0,1,Finance,36,0,1
+L10487,Website chat,This week,0,1,Finance,205,0,0
+L10488,Third-party listing,Just browsing,1,1,Finance,371,0,0
+L10489,Walk-in,1-3 months,1,1,Finance,10,0,1
+L10490,Website chat,1-3 months,0,1,Finance,45,0,1
+L10491,Phone,This month,0,1,Lease,14,0,0
+L10492,Third-party listing,1-3 months,0,1,Lease,106,1,0
+L10493,Third-party listing,1-3 months,0,1,Cash,32,0,0
+L10494,Third-party listing,Just browsing,0,0,Finance,56,0,1
+L10495,Website chat,1-3 months,1,1,Finance,15,1,1
+L10496,Walk-in,1-3 months,0,0,Finance,94,0,0
+L10497,Phone,This month,0,0,Lease,41,0,0
+L10498,Website chat,This week,0,1,Finance,62,0,1
+L10499,Walk-in,This month,0,0,Lease,97,0,0
+L10500,Third-party listing,This week,0,0,Finance,61,0,1
+L10501,Third-party listing,This month,0,0,Unknown,115,0,0
+L10502,Walk-in,1-3 months,0,1,Finance,60,0,0
+L10503,Third-party listing,This week,0,0,Lease,29,0,0
+L10504,Phone,1-3 months,0,0,Unknown,145,0,0
+L10505,Phone,This month,0,0,Finance,2,0,0
+L10506,Website chat,1-3 months,0,0,Unknown,85,1,0
+L10507,Phone,This month,1,0,Unknown,153,0,0
+L10508,Referral,This month,1,1,Unknown,54,0,1
+L10509,Website chat,Just browsing,1,0,Cash,49,0,0
+L10510,Walk-in,Just browsing,0,0,Cash,69,0,0
+L10511,Third-party listing,Just browsing,1,0,Finance,97,1,0
+L10512,Walk-in,1-3 months,0,1,Finance,125,1,0
+L10513,Walk-in,This month,0,1,Finance,10,0,1
+L10514,Phone,1-3 months,0,1,Finance,12,0,0
+L10515,Website chat,Just browsing,0,0,Unknown,11,0,0
+L10516,Phone,1-3 months,1,0,Finance,8,0,1
+L10517,Referral,Just browsing,1,1,Finance,221,0,0
+L10518,Website chat,Just browsing,1,1,Cash,106,1,0
+L10519,Walk-in,This week,0,0,Finance,149,0,1
+L10520,Third-party listing,This month,0,0,Lease,7,0,1
+L10521,Referral,1-3 months,1,1,Finance,208,1,1
+L10522,Phone,This month,0,0,Lease,49,0,0
+L10523,Referral,This week,0,0,Cash,12,1,1
+L10524,Phone,1-3 months,1,0,Finance,163,1,1
+L10525,Referral,This month,0,1,Finance,300,1,1
+L10526,Referral,Just browsing,1,0,Unknown,333,0,0
+L10527,Walk-in,This month,1,1,Finance,9,1,1
+L10528,Phone,Just browsing,1,1,Finance,37,0,0
+L10529,Third-party listing,1-3 months,1,1,Finance,129,0,0
+L10530,Website chat,Just browsing,1,0,Lease,32,0,0
+L10531,Referral,Just browsing,1,0,Finance,97,1,1
+L10532,Website chat,This week,0,1,Unknown,4,0,1
+L10533,Website chat,This month,1,0,Unknown,8,1,1
+L10534,Phone,1-3 months,1,0,Cash,118,1,0
+L10535,Phone,This month,1,0,Unknown,78,0,0
+L10536,Referral,1-3 months,1,1,Lease,20,0,1
+L10537,Referral,Just browsing,1,0,Finance,87,0,0
+L10538,Walk-in,1-3 months,1,0,Finance,20,1,1
+L10539,Third-party listing,Just browsing,1,0,Finance,112,1,0
+L10540,Website chat,1-3 months,0,1,Finance,289,0,0
+L10541,Website chat,Just browsing,1,1,Finance,15,0,0
+L10542,Walk-in,This month,1,0,Lease,53,1,1
+L10543,Third-party listing,This month,1,0,Unknown,26,0,0
+L10544,Website chat,This month,1,1,Unknown,162,0,0
+L10545,Third-party listing,This month,0,1,Finance,50,1,0
+L10546,Phone,This week,1,1,Finance,21,0,0
+L10547,Referral,This month,1,0,Finance,137,0,1
+L10548,Phone,1-3 months,0,1,Lease,67,0,0
+L10549,Phone,Just browsing,0,1,Cash,195,1,0
+L10550,Third-party listing,Just browsing,0,0,Lease,145,0,0
+L10551,Referral,Just browsing,1,0,Finance,106,0,0
+L10552,Website chat,1-3 months,1,0,Lease,50,0,0
+L10553,Third-party listing,1-3 months,0,0,Cash,40,0,0
+L10554,Third-party listing,This month,0,1,Unknown,69,0,0
+L10555,Phone,This week,1,0,Finance,48,1,1
+L10556,Phone,Just browsing,1,0,Unknown,53,1,0
+L10557,Third-party listing,This month,1,1,Cash,12,1,1
+L10558,Referral,Just browsing,1,0,Lease,9,1,0
+L10559,Third-party listing,This week,0,0,Lease,108,1,0
+L10560,Third-party listing,Just browsing,0,1,Cash,24,0,1
+L10561,Walk-in,Just browsing,0,0,Finance,121,0,0
+L10562,Walk-in,This month,0,1,Finance,18,0,1
+L10563,Walk-in,1-3 months,0,1,Finance,12,0,1
+L10564,Walk-in,Just browsing,1,0,Unknown,16,0,0
+L10565,Website chat,1-3 months,0,0,Finance,131,1,1
+L10566,Website chat,This month,0,1,Lease,113,0,0
+L10567,Phone,Just browsing,0,0,Unknown,16,0,0
+L10568,Phone,This month,1,1,Unknown,54,1,1
+L10569,Website chat,This month,1,0,Cash,9,0,0
+L10570,Third-party listing,Just browsing,1,0,Unknown,11,0,0
+L10571,Phone,1-3 months,0,1,Finance,188,0,0
+L10572,Website chat,1-3 months,0,0,Finance,73,1,0
+L10573,Walk-in,This month,1,0,Finance,61,0,1
+L10574,Third-party listing,1-3 months,1,1,Finance,50,0,1
+L10575,Walk-in,1-3 months,0,0,Finance,4,1,1
+L10576,Website chat,Just browsing,0,1,Finance,123,0,0
+L10577,Third-party listing,1-3 months,0,0,Unknown,94,1,0
+L10578,Phone,This week,1,1,Finance,12,0,1
+L10579,Walk-in,This month,1,0,Lease,78,0,1
+L10580,Website chat,This month,0,1,Lease,4,0,1
+L10581,Referral,1-3 months,1,1,Lease,196,0,0
+L10582,Website chat,This month,1,0,Finance,75,1,1
+L10583,Walk-in,1-3 months,0,1,Finance,34,1,1
+L10584,Website chat,1-3 months,1,0,Finance,25,0,0
+L10585,Referral,1-3 months,0,1,Lease,92,0,0
+L10586,Third-party listing,This week,1,0,Unknown,181,1,1
+L10587,Phone,Just browsing,0,1,Lease,295,0,0
+L10588,Referral,1-3 months,0,0,Finance,130,0,1
+L10589,Walk-in,This month,0,1,Finance,102,0,0
+L10590,Walk-in,This month,1,1,Finance,114,0,0
+L10591,Phone,This month,1,0,Finance,56,1,1
+L10592,Referral,This month,0,1,Finance,187,1,0
+L10593,Walk-in,This month,0,1,Unknown,219,1,1
+L10594,Referral,This month,0,0,Cash,290,0,0
+L10595,Website chat,Just browsing,0,1,Cash,63,1,0
+L10596,Walk-in,1-3 months,1,0,Lease,101,1,1
+L10597,Website chat,Just browsing,1,1,Finance,315,0,0
+L10598,Phone,This month,1,0,Finance,23,1,1
+L10599,Website chat,1-3 months,1,0,Unknown,12,1,0
+L10600,Third-party listing,1-3 months,0,1,Finance,47,1,1
+L10601,Referral,Just browsing,0,0,Unknown,86,0,0
+L10602,Walk-in,Just browsing,1,0,Unknown,136,0,0
+L10603,Website chat,This week,1,0,Unknown,3,1,1
+L10604,Website chat,1-3 months,0,0,Finance,105,1,0
+L10605,Referral,This month,1,0,Finance,117,0,1
+L10606,Phone,1-3 months,1,0,Finance,196,1,0
+L10607,Website chat,Just browsing,0,0,Finance,32,1,0
+L10608,Walk-in,Just browsing,1,0,Finance,17,0,0
+L10609,Phone,1-3 months,1,1,Finance,38,1,1
+L10610,Website chat,1-3 months,0,1,Cash,48,0,0
+L10611,Website chat,Just browsing,1,0,Finance,52,0,1
+L10612,Website chat,This week,1,0,Finance,4,1,0
+L10613,Phone,Just browsing,1,1,Lease,154,0,0
+L10614,Referral,This week,0,1,Unknown,132,1,1
+L10615,Website chat,Just browsing,1,1,Cash,60,0,0
+L10616,Phone,1-3 months,1,1,Cash,28,0,1
+L10617,Third-party listing,This month,1,0,Unknown,137,1,1
+L10618,Phone,1-3 months,1,0,Finance,94,0,1
+L10619,Website chat,1-3 months,1,0,Lease,5,0,0
+L10620,Website chat,Just browsing,1,1,Finance,484,0,0
+L10621,Third-party listing,This month,1,0,Unknown,50,0,0
+L10622,Walk-in,Just browsing,0,0,Lease,102,0,0
+L10623,Website chat,Just browsing,1,0,Finance,44,0,0
+L10624,Walk-in,1-3 months,1,0,Unknown,76,0,0
+L10625,Third-party listing,Just browsing,1,0,Unknown,23,0,0
+L10626,Referral,This month,1,0,Finance,109,0,1
+L10627,Referral,1-3 months,1,0,Unknown,93,1,1
+L10628,Phone,Just browsing,0,0,Finance,100,0,0
+L10629,Third-party listing,Just browsing,1,0,Cash,2,0,0
+L10630,Website chat,Just browsing,0,0,Finance,14,0,0
+L10631,Walk-in,This week,0,0,Finance,130,0,1
+L10632,Walk-in,This week,1,0,Finance,90,0,1
+L10633,Phone,1-3 months,1,0,Lease,15,1,1
+L10634,Phone,This month,0,1,Unknown,136,0,1
+L10635,Phone,Just browsing,1,0,Lease,4,1,0
+L10636,Referral,Just browsing,1,0,Cash,83,0,0
+L10637,Website chat,This week,0,1,Finance,8,1,1
+L10638,Website chat,This week,1,0,Lease,30,1,1
+L10639,Walk-in,This week,1,1,Lease,20,0,1
+L10640,Referral,1-3 months,1,1,Lease,29,0,0
+L10641,Phone,This month,1,0,Finance,14,0,0
+L10642,Third-party listing,1-3 months,1,0,Finance,186,0,0
+L10643,Referral,Just browsing,0,0,Unknown,7,0,1
+L10644,Phone,1-3 months,1,0,Finance,55,1,1
+L10645,Walk-in,This month,0,1,Unknown,47,0,0
+L10646,Referral,This week,0,0,Finance,10,0,1
+L10647,Website chat,This month,1,0,Unknown,35,0,0
+L10648,Walk-in,This month,1,0,Unknown,71,1,1
+L10649,Third-party listing,Just browsing,1,1,Finance,65,0,1
+L10650,Walk-in,This month,1,0,Lease,161,0,0
+L10651,Third-party listing,Just browsing,0,0,Cash,223,1,0
+L10652,Website chat,Just browsing,0,0,Unknown,10,1,0
+L10653,Referral,This month,1,0,Cash,119,0,1
+L10654,Referral,Just browsing,1,0,Finance,11,0,0
+L10655,Walk-in,This month,1,0,Finance,121,0,0
+L10656,Phone,1-3 months,1,0,Unknown,55,0,0
+L10657,Referral,This month,1,0,Finance,142,0,1
+L10658,Phone,This week,0,1,Finance,39,0,1
+L10659,Referral,1-3 months,0,1,Finance,405,0,0
+L10660,Referral,1-3 months,0,0,Unknown,18,0,1
+L10661,Phone,This month,1,0,Finance,81,0,1
+L10662,Referral,1-3 months,1,0,Unknown,276,1,0
+L10663,Walk-in,Just browsing,0,0,Finance,166,0,0
+L10664,Walk-in,1-3 months,1,1,Unknown,38,0,0
+L10665,Website chat,1-3 months,1,0,Cash,56,0,0
+L10666,Referral,This week,0,1,Cash,54,0,1
+L10667,Third-party listing,This week,0,1,Unknown,298,1,0
+L10668,Referral,1-3 months,1,1,Finance,88,0,0
+L10669,Third-party listing,Just browsing,1,0,Finance,464,1,0
+L10670,Walk-in,1-3 months,1,0,Lease,142,0,0
+L10671,Website chat,1-3 months,0,0,Finance,118,1,1
+L10672,Website chat,This week,1,1,Cash,136,1,1
+L10673,Walk-in,This month,1,0,Finance,14,0,1
+L10674,Third-party listing,1-3 months,0,1,Cash,78,1,1
+L10675,Third-party listing,Just browsing,1,0,Unknown,246,1,0
+L10676,Website chat,1-3 months,0,1,Unknown,116,0,0
+L10677,Walk-in,This month,0,1,Unknown,23,0,0
+L10678,Phone,Just browsing,1,1,Unknown,64,0,0
+L10679,Walk-in,This week,0,0,Unknown,269,0,1
+L10680,Walk-in,Just browsing,0,1,Finance,1,1,0
+L10681,Phone,Just browsing,1,0,Unknown,83,1,0
+L10682,Walk-in,1-3 months,1,1,Unknown,22,1,1
+L10683,Referral,This week,0,1,Finance,18,0,1
+L10684,Referral,1-3 months,0,0,Finance,51,0,1
+L10685,Phone,This month,0,0,Lease,11,0,0
+L10686,Website chat,Just browsing,1,1,Cash,543,0,0
+L10687,Phone,This week,0,1,Cash,29,1,1
+L10688,Phone,1-3 months,0,0,Unknown,247,0,0
+L10689,Referral,This month,0,0,Cash,49,0,0
+L10690,Walk-in,This month,1,0,Finance,38,0,0
+L10691,Phone,1-3 months,0,0,Finance,182,0,0
+L10692,Walk-in,This month,1,0,Unknown,309,0,0
+L10693,Walk-in,This week,0,1,Finance,16,1,1
+L10694,Phone,1-3 months,1,0,Finance,189,0,0
+L10695,Walk-in,Just browsing,1,1,Finance,4,1,0
+L10696,Phone,1-3 months,0,1,Finance,67,0,0
+L10697,Phone,Just browsing,1,0,Unknown,419,1,0
+L10698,Referral,1-3 months,1,0,Lease,13,0,0
+L10699,Third-party listing,Just browsing,1,0,Finance,23,0,0
+L10700,Website chat,1-3 months,1,1,Finance,14,0,1
+L10701,Walk-in,1-3 months,1,0,Unknown,66,0,0
+L10702,Third-party listing,1-3 months,1,1,Finance,58,0,1
+L10703,Referral,This month,1,1,Cash,28,0,1
+L10704,Walk-in,1-3 months,1,0,Unknown,36,0,0
+L10705,Referral,This month,0,1,Finance,5,0,0
+L10706,Website chat,1-3 months,1,0,Finance,53,0,1
+L10707,Phone,1-3 months,0,0,Unknown,36,1,0
+L10708,Phone,Just browsing,1,0,Finance,10,0,0
+L10709,Phone,This week,1,0,Finance,205,1,1
+L10710,Third-party listing,Just browsing,0,0,Finance,253,1,0
+L10711,Referral,1-3 months,0,1,Unknown,31,0,0
+L10712,Walk-in,Just browsing,1,0,Cash,114,1,0
+L10713,Phone,Just browsing,0,0,Finance,18,1,1
+L10714,Third-party listing,1-3 months,1,0,Unknown,115,1,0
+L10715,Walk-in,This week,0,0,Cash,13,1,1
+L10716,Website chat,This week,1,0,Lease,6,1,1
+L10717,Website chat,This month,1,0,Unknown,195,0,0
+L10718,Phone,This month,0,0,Lease,190,0,0
+L10719,Third-party listing,1-3 months,1,1,Unknown,125,0,0
+L10720,Third-party listing,This week,0,1,Finance,8,0,0
+L10721,Walk-in,This week,1,0,Finance,22,0,0
+L10722,Website chat,This week,1,0,Unknown,118,0,1
+L10723,Website chat,This week,1,1,Unknown,65,1,0
+L10724,Website chat,1-3 months,0,1,Lease,63,0,1
+L10725,Referral,This week,1,1,Finance,12,0,1
+L10726,Referral,This month,0,1,Finance,133,0,1
+L10727,Referral,This month,1,1,Finance,116,0,0
+L10728,Phone,Just browsing,0,1,Lease,118,1,0
+L10729,Referral,This month,1,1,Finance,95,0,1
+L10730,Phone,This week,0,1,Finance,31,0,0
+L10731,Phone,This week,1,1,Lease,362,1,1
+L10732,Third-party listing,This week,0,1,Unknown,470,1,1
+L10733,Website chat,Just browsing,0,1,Unknown,114,0,0
+L10734,Phone,1-3 months,1,1,Unknown,12,1,1
+L10735,Walk-in,1-3 months,1,1,Unknown,13,0,1
+L10736,Website chat,Just browsing,0,1,Unknown,240,0,0
+L10737,Third-party listing,1-3 months,1,1,Finance,87,0,0
+L10738,Website chat,This month,0,1,Finance,13,1,1
+L10739,Website chat,This month,1,0,Unknown,104,0,1
+L10740,Walk-in,This week,1,1,Finance,212,0,1
+L10741,Referral,This month,0,1,Finance,53,0,0
+L10742,Walk-in,This month,0,0,Finance,166,1,0
+L10743,Referral,This month,1,0,Unknown,144,0,1
+L10744,Website chat,Just browsing,0,0,Finance,54,1,0
+L10745,Referral,This month,1,0,Cash,151,0,1
+L10746,Third-party listing,1-3 months,0,1,Finance,6,1,1
+L10747,Referral,1-3 months,1,0,Finance,8,1,0
+L10748,Walk-in,Just browsing,0,0,Finance,47,1,1
+L10749,Website chat,1-3 months,1,0,Cash,40,0,0
+L10750,Walk-in,1-3 months,1,0,Finance,750,0,0
+L10751,Phone,This month,0,0,Finance,27,0,0
+L10752,Third-party listing,This week,1,0,Unknown,109,0,1
+L10753,Walk-in,This month,1,1,Finance,81,0,0
+L10754,Website chat,This month,1,0,Unknown,4,0,1
+L10755,Third-party listing,1-3 months,0,1,Lease,128,0,0
+L10756,Walk-in,1-3 months,1,0,Lease,35,1,1
+L10757,Phone,1-3 months,0,1,Unknown,156,0,0
+L10758,Phone,1-3 months,1,1,Finance,56,0,1
+L10759,Referral,This month,1,1,Finance,44,1,1
+L10760,Walk-in,Just browsing,1,0,Finance,160,0,0
+L10761,Third-party listing,1-3 months,0,0,Cash,79,0,0
+L10762,Referral,Just browsing,1,0,Finance,194,0,0
+L10763,Third-party listing,This week,1,0,Unknown,70,1,1
+L10764,Website chat,Just browsing,0,0,Lease,98,1,0
+L10765,Phone,Just browsing,0,1,Lease,126,0,0
+L10766,Phone,This month,1,1,Unknown,296,0,0
+L10767,Phone,Just browsing,0,0,Unknown,172,0,0
+L10768,Walk-in,This month,1,0,Cash,191,0,0
+L10769,Third-party listing,1-3 months,1,0,Finance,2,1,0
+L10770,Walk-in,1-3 months,1,1,Lease,159,1,1
+L10771,Phone,This week,1,1,Lease,8,1,1
+L10772,Phone,This month,1,0,Cash,64,0,0
+L10773,Phone,Just browsing,0,0,Lease,5,1,0
+L10774,Website chat,This month,0,0,Finance,40,1,0
+L10775,Third-party listing,This month,1,0,Lease,74,1,1
+L10776,Website chat,Just browsing,1,0,Unknown,100,0,0
+L10777,Website chat,Just browsing,0,0,Finance,85,0,0
+L10778,Walk-in,Just browsing,1,1,Cash,15,0,1
+L10779,Walk-in,This week,1,0,Finance,129,0,1
+L10780,Phone,1-3 months,1,0,Unknown,136,1,0
+L10781,Phone,This month,1,0,Unknown,46,1,0
+L10782,Phone,This month,1,0,Lease,6,1,1
+L10783,Website chat,1-3 months,0,0,Finance,127,0,0
+L10784,Third-party listing,1-3 months,1,1,Lease,203,1,0
+L10785,Website chat,Just browsing,1,0,Finance,137,0,0
+L10786,Walk-in,Just browsing,1,1,Finance,12,1,1
+L10787,Website chat,Just browsing,0,1,Unknown,49,0,0
+L10788,Referral,Just browsing,0,1,Cash,109,0,0
+L10789,Phone,1-3 months,1,0,Lease,182,0,0
+L10790,Website chat,This month,1,0,Unknown,10,1,1
+L10791,Third-party listing,Just browsing,0,0,Cash,87,0,0
+L10792,Third-party listing,1-3 months,1,0,Cash,34,0,0
+L10793,Website chat,This month,1,0,Unknown,5,1,1
+L10794,Phone,1-3 months,1,0,Cash,41,0,0
+L10795,Website chat,This month,1,1,Lease,6,0,1
+L10796,Phone,Just browsing,1,1,Finance,112,1,0
+L10797,Walk-in,This month,1,1,Finance,3,0,1
+L10798,Third-party listing,This month,0,1,Finance,228,0,0
+L10799,Walk-in,Just browsing,0,0,Finance,62,1,0
+L10800,Walk-in,This month,0,0,Finance,181,0,0
+L10801,Phone,Just browsing,1,0,Finance,35,1,0
+L10802,Phone,This week,1,0,Finance,145,0,0
+L10803,Third-party listing,Just browsing,1,1,Finance,91,0,0
+L10804,Website chat,This week,0,0,Unknown,12,1,1
+L10805,Referral,This month,0,0,Cash,47,0,0
+L10806,Referral,This week,1,1,Unknown,9,0,0
+L10807,Walk-in,1-3 months,1,1,Finance,129,0,1
+L10808,Referral,1-3 months,0,0,Cash,74,1,1
+L10809,Phone,1-3 months,0,0,Unknown,2,0,0
+L10810,Referral,Just browsing,0,0,Finance,15,1,1
+L10811,Third-party listing,1-3 months,1,0,Cash,24,1,0
+L10812,Referral,Just browsing,1,0,Finance,154,1,0
+L10813,Phone,This month,1,0,Lease,24,1,1
+L10814,Walk-in,This week,0,0,Finance,42,0,1
+L10815,Third-party listing,Just browsing,0,1,Finance,20,0,0
+L10816,Walk-in,Just browsing,0,0,Unknown,104,0,0
+L10817,Website chat,1-3 months,0,1,Finance,99,0,0
+L10818,Third-party listing,1-3 months,1,0,Cash,43,1,1
+L10819,Referral,This month,1,0,Unknown,7,0,0
+L10820,Website chat,This month,0,1,Finance,466,0,0
+L10821,Phone,1-3 months,1,0,Finance,170,0,1
+L10822,Website chat,1-3 months,0,1,Cash,31,0,0
+L10823,Walk-in,Just browsing,1,1,Lease,41,1,1
+L10824,Phone,This month,1,1,Finance,84,1,1
+L10825,Phone,This week,0,0,Unknown,117,1,0
+L10826,Website chat,This week,1,0,Lease,187,0,0
+L10827,Phone,1-3 months,0,0,Unknown,195,0,0
+L10828,Walk-in,Just browsing,1,0,Finance,59,1,0
+L10829,Third-party listing,This month,1,0,Unknown,388,0,0
+L10830,Walk-in,This month,1,1,Cash,24,0,1
+L10831,Third-party listing,1-3 months,1,0,Unknown,97,0,0
+L10832,Third-party listing,Just browsing,1,0,Cash,66,1,0
+L10833,Third-party listing,This month,1,0,Finance,24,0,1
+L10834,Phone,This month,1,1,Unknown,64,0,0
+L10835,Phone,Just browsing,0,0,Finance,72,0,0
+L10836,Referral,Just browsing,1,0,Finance,73,0,0
+L10837,Website chat,1-3 months,0,0,Finance,138,0,0
+L10838,Third-party listing,This month,1,0,Cash,161,0,1
+L10839,Third-party listing,1-3 months,0,0,Unknown,223,1,0
+L10840,Walk-in,Just browsing,0,0,Finance,7,1,0
+L10841,Referral,This month,0,1,Finance,7,0,1
+L10842,Walk-in,This month,1,1,Unknown,449,1,1
+L10843,Referral,1-3 months,1,0,Unknown,81,0,0
+L10844,Phone,1-3 months,1,0,Finance,49,1,1
+L10845,Referral,1-3 months,1,0,Finance,85,0,0
+L10846,Phone,This month,1,0,Cash,58,0,0
+L10847,Referral,Just browsing,1,1,Unknown,51,0,0
+L10848,Phone,1-3 months,1,0,Finance,3,1,1
+L10849,Walk-in,1-3 months,0,0,Cash,186,0,0
+L10850,Website chat,1-3 months,1,0,Unknown,42,1,1
+L10851,Referral,This month,1,0,Finance,61,1,1
+L10852,Third-party listing,1-3 months,1,1,Finance,71,0,0
+L10853,Third-party listing,This month,0,0,Unknown,52,1,1
+L10854,Referral,This month,1,0,Unknown,193,0,1
+L10855,Walk-in,This month,1,0,Finance,32,0,0
+L10856,Walk-in,This month,1,1,Cash,13,0,1
+L10857,Website chat,1-3 months,1,0,Finance,46,0,0
+L10858,Referral,This month,1,1,Unknown,30,0,0
+L10859,Phone,This month,1,1,Lease,140,1,1
+L10860,Phone,1-3 months,0,0,Finance,28,0,1
+L10861,Referral,This week,0,0,Unknown,134,1,1
+L10862,Walk-in,Just browsing,0,0,Finance,12,0,1
+L10863,Third-party listing,Just browsing,0,1,Unknown,9,1,1
+L10864,Website chat,1-3 months,1,0,Unknown,5,0,1
+L10865,Website chat,1-3 months,0,0,Lease,1,0,0
+L10866,Website chat,Just browsing,1,1,Lease,109,1,0
+L10867,Phone,1-3 months,1,0,Finance,176,1,0
+L10868,Walk-in,Just browsing,0,0,Lease,289,0,0
+L10869,Third-party listing,Just browsing,1,1,Cash,22,0,0
+L10870,Website chat,This month,1,1,Cash,85,1,1
+L10871,Referral,Just browsing,1,0,Unknown,41,1,0
+L10872,Third-party listing,This month,0,0,Finance,179,0,0
+L10873,Referral,This month,1,1,Lease,27,1,1
+L10874,Third-party listing,1-3 months,0,1,Finance,229,0,0
+L10875,Walk-in,This month,1,1,Finance,54,0,1
+L10876,Website chat,This month,1,1,Finance,292,1,1
+L10877,Website chat,1-3 months,1,1,Unknown,11,0,0
+L10878,Website chat,1-3 months,0,0,Finance,8,1,0
+L10879,Referral,This week,0,1,Finance,32,0,0
+L10880,Website chat,1-3 months,1,0,Finance,88,0,0
+L10881,Walk-in,1-3 months,1,1,Finance,8,1,1
+L10882,Walk-in,Just browsing,0,1,Unknown,1,0,0
+L10883,Website chat,This week,1,1,Lease,19,0,0
+L10884,Phone,This month,0,0,Finance,30,0,0
+L10885,Referral,1-3 months,0,0,Cash,241,0,0
+L10886,Walk-in,1-3 months,0,0,Unknown,5,0,0
+L10887,Phone,This month,1,0,Finance,205,1,1
+L10888,Third-party listing,Just browsing,0,0,Cash,108,0,0
+L10889,Phone,This month,0,1,Finance,96,0,0
+L10890,Third-party listing,Just browsing,1,0,Finance,43,0,0
+L10891,Walk-in,This month,1,0,Cash,255,1,1
+L10892,Phone,This month,0,0,Finance,72,0,0
+L10893,Website chat,Just browsing,0,0,Cash,107,1,0
+L10894,Third-party listing,1-3 months,1,1,Cash,298,0,1
+L10895,Website chat,This month,1,0,Unknown,37,1,1
+L10896,Walk-in,Just browsing,1,1,Finance,27,0,0
+L10897,Website chat,1-3 months,1,0,Lease,98,0,0
+L10898,Third-party listing,Just browsing,1,0,Finance,121,1,1
+L10899,Referral,Just browsing,1,1,Lease,288,0,0
+L10900,Walk-in,This month,1,0,Finance,45,1,1
+L10901,Website chat,This month,0,0,Unknown,55,0,0
+L10902,Phone,Just browsing,1,1,Cash,19,1,0
+L10903,Referral,This month,1,1,Unknown,49,0,1
+L10904,Website chat,Just browsing,1,1,Cash,8,0,0
+L10905,Website chat,1-3 months,1,0,Finance,146,0,0
+L10906,Phone,This week,1,0,Finance,94,0,0
+L10907,Website chat,This month,0,0,Cash,217,0,0
+L10908,Phone,This week,1,1,Finance,70,1,1
+L10909,Phone,Just browsing,1,0,Unknown,17,0,0
+L10910,Phone,This week,1,0,Finance,25,0,0
+L10911,Phone,Just browsing,1,0,Lease,16,0,0
+L10912,Third-party listing,Just browsing,1,0,Finance,5,1,0
+L10913,Third-party listing,1-3 months,1,1,Finance,22,1,1
+L10914,Third-party listing,This week,0,1,Finance,30,0,0
+L10915,Third-party listing,Just browsing,0,0,Finance,329,0,0
+L10916,Third-party listing,1-3 months,0,0,Lease,13,0,0
+L10917,Walk-in,Just browsing,0,1,Finance,114,0,0
+L10918,Third-party listing,1-3 months,1,1,Finance,206,0,0
+L10919,Referral,This month,1,1,Finance,104,0,1
+L10920,Phone,This month,0,0,Finance,211,1,0
+L10921,Third-party listing,Just browsing,0,0,Unknown,9,0,0
+L10922,Website chat,1-3 months,1,0,Unknown,16,0,0
+L10923,Website chat,Just browsing,1,1,Unknown,71,1,0
+L10924,Referral,This month,1,0,Finance,12,0,1
+L10925,Walk-in,This month,0,0,Finance,315,0,0
+L10926,Website chat,This month,0,0,Finance,65,0,0
+L10927,Walk-in,1-3 months,0,0,Finance,4,0,0
+L10928,Third-party listing,1-3 months,0,1,Finance,49,1,0
+L10929,Referral,This month,1,0,Finance,52,0,1
+L10930,Third-party listing,This month,0,0,Unknown,121,0,0
+L10931,Walk-in,This month,1,0,Unknown,92,0,0
+L10932,Referral,Just browsing,1,0,Finance,88,0,0
+L10933,Walk-in,Just browsing,0,0,Cash,44,1,0
+L10934,Third-party listing,Just browsing,0,0,Finance,56,0,0
+L10935,Website chat,This month,1,1,Unknown,269,1,0
+L10936,Website chat,This week,0,0,Cash,47,0,0
+L10937,Walk-in,Just browsing,0,1,Lease,102,0,0
+L10938,Referral,1-3 months,0,0,Finance,134,0,0
+L10939,Third-party listing,This month,1,1,Cash,176,0,0
+L10940,Phone,Just browsing,1,0,Finance,213,1,1
+L10941,Walk-in,This month,1,0,Cash,234,0,0
+L10942,Walk-in,1-3 months,0,1,Finance,14,0,1
+L10943,Referral,This month,0,1,Unknown,25,0,0
+L10944,Third-party listing,This month,0,0,Finance,19,1,0
+L10945,Website chat,Just browsing,0,0,Cash,26,0,0
+L10946,Website chat,This month,1,1,Lease,6,0,1
+L10947,Referral,This month,0,0,Finance,69,0,1
+L10948,Phone,Just browsing,0,1,Finance,42,0,0
+L10949,Phone,This month,1,1,Unknown,30,0,0
+L10950,Phone,Just browsing,1,0,Lease,103,1,0
+L10951,Third-party listing,Just browsing,0,0,Lease,48,1,0
+L10952,Third-party listing,This month,1,0,Cash,47,1,1
+L10953,Referral,This week,1,1,Unknown,234,0,1
+L10954,Third-party listing,Just browsing,0,1,Unknown,42,0,0
+L10955,Website chat,This week,0,0,Lease,118,1,1
+L10956,Referral,1-3 months,0,1,Finance,33,0,0
+L10957,Website chat,Just browsing,1,1,Unknown,107,0,0
+L10958,Website chat,This month,1,0,Finance,16,0,1
+L10959,Website chat,1-3 months,1,0,Unknown,138,1,0
+L10960,Phone,This month,0,0,Finance,25,1,1
+L10961,Referral,This month,0,0,Lease,18,1,0
+L10962,Third-party listing,Just browsing,1,1,Finance,64,0,0
+L10963,Website chat,Just browsing,1,0,Cash,45,0,0
+L10964,Phone,Just browsing,0,1,Finance,2,1,1
+L10965,Walk-in,1-3 months,0,0,Finance,297,0,0
+L10966,Third-party listing,1-3 months,0,0,Unknown,90,0,0
+L10967,Phone,Just browsing,0,0,Finance,127,1,0
+L10968,Third-party listing,Just browsing,0,1,Finance,113,1,1
+L10969,Phone,This month,0,1,Unknown,176,0,0
+L10970,Third-party listing,This month,0,0,Finance,155,0,0
+L10971,Third-party listing,This month,1,1,Unknown,91,0,0
+L10972,Third-party listing,This week,0,0,Finance,104,0,1
+L10973,Third-party listing,This week,0,1,Cash,33,1,1
+L10974,Third-party listing,This week,0,1,Finance,47,1,1
+L10975,Referral,This month,0,0,Finance,6,0,0
+L10976,Website chat,This month,1,1,Finance,89,1,1
+L10977,Walk-in,This week,1,0,Finance,51,1,0
+L10978,Website chat,1-3 months,1,0,Cash,54,0,0
+L10979,Website chat,1-3 months,1,1,Finance,52,1,1
+L10980,Phone,Just browsing,1,1,Lease,15,1,1
+L10981,Third-party listing,Just browsing,1,0,Finance,69,0,0
+L10982,Phone,Just browsing,1,1,Finance,202,1,0
+L10983,Third-party listing,This week,0,0,Finance,288,0,0
+L10984,Phone,1-3 months,0,0,Finance,92,1,0
+L10985,Phone,Just browsing,0,1,Finance,9,0,0
+L10986,Third-party listing,This week,1,0,Cash,37,1,1
+L10987,Third-party listing,This week,1,0,Unknown,60,0,0
+L10988,Phone,1-3 months,0,1,Finance,5,1,0
+L10989,Referral,This month,1,0,Finance,47,0,0
+L10990,Walk-in,Just browsing,1,0,Finance,39,0,1
+L10991,Walk-in,This week,1,1,Lease,58,1,1
+L10992,Walk-in,1-3 months,0,0,Finance,11,0,0
+L10993,Third-party listing,1-3 months,1,1,Finance,42,0,1
+L10994,Walk-in,This month,1,1,Finance,21,1,0
+L10995,Walk-in,1-3 months,0,0,Cash,76,1,1
+L10996,Walk-in,This month,1,1,Finance,28,0,0
+L10997,Third-party listing,This month,1,1,Unknown,86,0,0
+L10998,Phone,This month,0,0,Unknown,27,0,0
+L10999,Phone,Just browsing,0,1,Cash,102,0,0
